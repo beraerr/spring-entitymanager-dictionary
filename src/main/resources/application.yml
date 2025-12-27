@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: s29315-TPO03-EntityManager
+  profiles:
+    active: original
+  datasource:
+    url: jdbc:h2:file:.\db\flashcards;DB_CLOSE_ON_EXIT=FALSE
+    username: bera
+    password: test
+  h2:
+    console:
+      enabled: true
+      path: /my-h2-console
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
